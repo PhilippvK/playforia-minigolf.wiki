@@ -1,12 +1,24 @@
 > :warning: **This is a draft!**
 
+This page contains extensive information and tips for hosting your own Minigolf Server to play with your friends. Approaches are compared to make finding the best suitable one easier.
+
+The Minigolf game can not be played without a running server. When you just want to play by yourself of if the other players are in the same local network (or WIFI) you can just run the server on your device without having to deal with opening ports to the World Wide Web.
+
 ## Warning
 
-COPYRIGHT,...
+I do not recommend to host a public server, which is available for everyone because of the following reasons:
+- Server-side code is vulnerable from the WWW easily
+- GDPR rules are not fulfilled in EU-countries
+- Due to lack of moderation, racism and further discrimination/insults are likely in the chatrooms
+- You could end up having a copyright infringement
+
+I do not take any responsibility for any available servers!
 
 ## TLDR
 
-**TODO**
+If you have experience with hosting game servers, you may skip most of the following sections.
+
+However if you just want to play with your friends which are not in your local network, click [here](#Using-the-Hamachi-Application).
 
 ## Content
 
