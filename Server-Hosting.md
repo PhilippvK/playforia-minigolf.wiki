@@ -10,18 +10,18 @@ COPYRIGHT,...
 
 ## Content
 
-- [Hosting Approaches](#Hosting%20Approaches)
-  - [Manual](##Manual)
-  - [Container based](##Container%20based)
-    - [Using the provided Image](###Using%20the%20provided%20Image)
-    - [Building and Updating the Image](###Building%20and%20Updating%20the%20Image)
+- [Hosting Approaches](#Hosting-Approaches)
+  - [Manual](#Manual)
+  - [Container based](#Container-based)
+    - [Using the provided Image](#Using-the-provided-Image)
+    - [Building and Updating the Image](#Building%20and%20Updating%20the%20Image)
 - [Make my Server available for others](#Make%20my%20Server%20available%20for%20others)
-  - [Self Hosting](##Self%20Hosting)
-    - [Open ports in your Router](###Open%20ports%20in%20your%20Router)
-    - [Using the Hamachi Application](###Using%20the%20Hamachi%20Application)
-    - [Ngrok Tunneling](###Ngrok%20Tunneling)
-  - [Using a Cloud-Provider](##Using%20a%20Cloud-Provider)
-    - [Google Cloud](###Example%20Setup%20using%20Google%20Cloud)
+  - [Self Hosting](#Self%20Hosting)
+    - [Open ports in your Router](#Open%20ports%20in%20your%20Router)
+    - [Using the Hamachi Application](#Using%20the%20Hamachi%20Application)
+    - [Ngrok Tunneling](#Ngrok%20Tunneling)
+  - [Using a Cloud-Provider](#Using%20a%20Cloud-Provider)
+    - [Google Cloud](#Example%20Setup%20using%20Google%20Cloud)
 
 
 ### Using the provided Image
