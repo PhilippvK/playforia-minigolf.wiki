@@ -16,9 +16,7 @@ Here is a list of my ideas:
 
 Due to the aforementioned reasons the seconds approach is more realistic at the moment. The project is *Work-in-Progress*, but feedback is welcome!
 
-## Proof of Concept
-
-## Demo
+## Demo (Proof of Concept)
 
 The Client is currently hosted via GitHub Pages which is served by the [`cheerpj_pages`](https://github.com/PhilippvK/playforia-minigolf/tree/cheerpj_pages) branch. This branch however is deployed via GitHub Actions automatically when new commits are pushed to the [`cherrpj`](https://github.com/PhilippvK/playforia-minigolf/tree/cheerpj) branch. It may happen that this Branch is outdated compared to the `master` branch!
 
