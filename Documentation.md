@@ -38,7 +38,7 @@ The Java Applet-based Minigolf Client was one of the most popular multiplayer ga
 ## Documentation
 
 ### Content
-* [FAQ](#faq)
+* [FAQ](#FAQ)
 * [Dependencies](#Dependencies)
 * [Building](#Building)
 * [Usage](#Usage)
