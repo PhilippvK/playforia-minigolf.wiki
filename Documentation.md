@@ -53,6 +53,8 @@ See Wiki-Page: **TODO**
 
 #### Supported Platforms
 
+##### Running
+
 Tested:
 - MacOS 10.14.5 Mojave with Java Version `1.8.0_152-ea` with (Open)JDK
 - Ubuntu 19.04 with Java version `1.8.0_265`
@@ -61,13 +63,16 @@ Tested:
 
 Feel free to report further compatible OSes via an Issue or Pull Request!
 
-#### Software Requirements
-
 ### Building
 
 If you just want to run the latest stable version of the game without having to deal with compilers, check out the [Releases](https://github.com/PhilippvK/playforia-minigolf/releases).
 
 #### Compiling from Source
+
+
+#### Known Issues
+
+The Maven plugin `com.akathist.maven.plugins.launch4j.launch4j-maven-plugin` is only available for x86 platforms. However building on ARM architectures (i. e. Raspberry Pi) is still possible if you manually remove the corresponding `<plugin>...</plugin>` section from the `client/pom.xml`.
 
 ### Usage
 
